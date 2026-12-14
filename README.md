@@ -57,7 +57,19 @@ I split location text, explored salary ranges and created a separate indicator f
 skills_split = df['Skills'].str.get_dummies(sep=',')
 ```
 
-I found 12 of 750 postings with Data Analyst in the title, ignoring capitalization. The notebook counts columns starting at AI, which can skip skill labels that sort before it.
+### Original notebook charts
+
+Of the 750 postings in `Raw_Dataset.csv`, 12 contained “Data Analyst” in the job title. The charts show the initial counts before I standardized the skill labels. The notebook starts counting at the `AI` column, so it can skip labels that sort before it, including those with leading spaces.
+
+**All 750 postings**
+
+![Original skill counts across all postings, with TensorFlow showing the longest bar.](images/skills-all-postings.webp)
+
+**12 postings with Data Analyst in the title**
+
+![Original counts for Data Analyst postings, with Azure, machine learning, R and TensorFlow each appearing twice.](images/skills-data-analyst.webp)
+
+The original chart counts R in two postings. After cleaning the labels and checking every skill column, I found it in seven. This difference shows how inconsistent formatting can change a ranking.
 
 **Separate validation against the original CSV**  
 I split all skill labels on commas, trimmed spaces, standardized capitalization and counted each skill once per posting. Among those 12 postings, 7 mentioned R, 6 mentioned machine learning, 4 mentioned SQL and 4 mentioned Azure. The notebook charts still use the original counting method. This small sample cannot establish broader hiring trends.
