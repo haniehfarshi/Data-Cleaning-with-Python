@@ -77,9 +77,9 @@ The three notebooks follow a common process. Inspect the source, identify qualit
 |---|---:|---:|---|
 | Customer Call List.xlsx | 21 | 8 | [Download from Alex The Analyst’s Pandas series](https://github.com/AlexTheAnalyst/PandasYouTubeSeries/blob/main/Customer%20Call%20List.xlsx). The workbook used here matches this file exactly. |
 | messy_customer_orders.csv | 51,000 | 12 | Local practice file. Public source unconfirmed. |
-| Raw_Dataset.csv | 750 | 7 | Local job listings file. Public source unconfirmed. |
+| Raw_Dataset.csv | 750 | 7 | [Data Scientist Job Roles in UK](https://www.kaggle.com/datasets/emreksz/data-scientist-job-roles-in-uk) by [emreksz](https://www.kaggle.com/emreksz) on Kaggle. |
 
-The call list project can be reproduced with the linked workbook. The other two notebooks require the corresponding CSV files to reproduce the reported figures.
+Download the call list workbook and the job listings from the links above. Extract the Kaggle download and place `Raw_Dataset.csv` in `data/`. The customer orders notebook still requires a separate copy of `messy_customer_orders.csv`.
 
 ## How to run
 
