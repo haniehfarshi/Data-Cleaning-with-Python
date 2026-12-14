@@ -57,7 +57,10 @@ I split location text, explored salary ranges and created a separate indicator f
 skills_split = df['Skills'].str.get_dummies(sep=',')
 ```
 
-I then filtered job titles for Data Analyst, ignoring capitalization. In the saved filtered output, Azure and machine learning each appeared in two postings. These counts describe this sample only.
+I found 12 of 750 postings with Data Analyst in the title, ignoring capitalization. The notebook counts columns starting at AI, which can skip skill labels that sort before it.
+
+**Separate validation against the original CSV**  
+I split all skill labels on commas, trimmed spaces, standardized capitalization and counted each skill once per posting. Among those 12 postings, 7 mentioned R, 6 mentioned machine learning, 4 mentioned SQL and 4 mentioned Azure. The notebook charts still use the original counting method. This small sample cannot establish broader hiring trends.
 
 **Reporting recommendation**  
 Compare the percentage of postings mentioning each skill within each group. Check for extra spaces and spelling variants before ranking. The original salary code replaces K with 100, which misstates amounts. Salary comparisons are excluded pending correction.
@@ -67,6 +70,16 @@ Compare the percentage of postings mentioning each skill within each group. Chec
 I used **Python, pandas and NumPy** in Jupyter, profiling reports for exploration, regular expressions for text cleaning, and Matplotlib and WordCloud for visualization.
 
 The three notebooks follow a common process. Inspect the source, identify quality issues, apply field-specific rules, then review what the remaining records can support.
+
+## Datasets and access
+
+| Input | Rows | Columns | Source and availability |
+|---|---:|---:|---|
+| Customer Call List.xlsx | 21 | 8 | [Download from Alex The Analyst’s Pandas series](https://github.com/AlexTheAnalyst/PandasYouTubeSeries/blob/main/Customer%20Call%20List.xlsx). The workbook used here matches this file exactly. |
+| messy_customer_orders.csv | 51,000 | 12 | Local practice file. Public source unconfirmed. |
+| Raw_Dataset.csv | 750 | 7 | Local job listings file. Public source unconfirmed. |
+
+The call list project can be reproduced with the linked workbook. The other two notebooks require the corresponding CSV files to reproduce the reported figures.
 
 ## How to run
 
