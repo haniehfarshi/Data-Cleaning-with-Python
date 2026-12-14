@@ -76,10 +76,10 @@ The three notebooks follow a common process. Inspect the source, identify qualit
 | Input | Rows | Columns | Source and availability |
 |---|---:|---:|---|
 | Customer Call List.xlsx | 21 | 8 | [Download from Alex The Analyst’s Pandas series](https://github.com/AlexTheAnalyst/PandasYouTubeSeries/blob/main/Customer%20Call%20List.xlsx). The workbook used here matches this file exactly. |
-| messy_customer_orders.csv | 51,000 | 12 | Local practice file. Public source unconfirmed. |
+| messy_customer_orders.csv | 51,000 | 12 | Synthetic practice dataset created by **Karina Data Scientist** using ChatGPT. |
 | Raw_Dataset.csv | 750 | 7 | [Data Scientist Job Roles in UK](https://www.kaggle.com/datasets/emreksz/data-scientist-job-roles-in-uk) by [emreksz](https://www.kaggle.com/emreksz) on Kaggle. |
 
-Download the call list workbook and the job listings from the links above. Extract the Kaggle download and place `Raw_Dataset.csv` in `data/`. The customer orders notebook still requires a separate copy of `messy_customer_orders.csv`.
+Download the call list workbook and the job listings from the links above. Extract the Kaggle download and place `Raw_Dataset.csv` in `data/`. The customer orders CSV is not included in this repository. To reproduce the results, save a copy of Karina’s dataset as `data/messy_customer_orders.csv`.
 
 ## How to run
 
